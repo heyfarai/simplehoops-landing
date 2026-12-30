@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'How Shuuk collects, uses, and protects information across our basketball team and league software.',
-  alternates: { canonical: '/privacy' },
+  alternates: { canonical: '/privacy', languages: { en: '/privacy', ko: '/privacy/ko' } },
   openGraph: { url: 'https://shuuk.ca/privacy', title: 'Privacy Policy | Shuuk' },
   twitter: { title: 'Privacy Policy | Shuuk' },
 };
@@ -12,6 +12,7 @@ export default function PrivacyPage() {
   return (
     <article className="bg-bg-body px-6 py-16 md:py-24">
       <div className="max-w-3xl mx-auto">
+        <a href="/privacy/ko" lang="ko" hrefLang="ko" className="inline-block mb-6 font-body text-sm text-ink underline underline-offset-4">한국어</a>
         <h1 className="font-display font-black uppercase text-4xl md:text-6xl leading-[0.95] text-ink mb-4">
           Privacy Policy
         </h1>
